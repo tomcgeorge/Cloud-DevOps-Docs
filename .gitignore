@@ -1,0 +1,25 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate.backup
+crash.log
+*.tfvars
+*.tfvars.json
+
+.env
+.env.*
+*.pem
+*.key
+secrets.txt
+credentials
+credentials.*
+*.p12
+*.crt
+
+# Python / build artifacts
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
